@@ -1,0 +1,22 @@
+.DS_Store
+node_modules/
+test/out/
+__pycache__/
+.venv/
+
+# Never commit recordings or transcripts of real calls
+*.transcript.txt
+*.mp4
+*.mov
+*.m4a
+calls/
+
+# The owner's private build: uses a licensed typeface that is not part of this repository
+app/app.js
+app/fonts/
+
+# Internal working notes
+HANDOFF.md
+
+# Screenshots written by the browser tests
+/*.png
