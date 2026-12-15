@@ -1,0 +1,9 @@
+{"sample": {},
+ "db": {"rules": [{"path": "team", "read": "interact", "write": "interact"}]},
+ "user": {"scopes": ["profile"]},
+ "downloads": true, "desktop": {},
+ "mcp": {"servers": [
+   {"server": "Granola", "tools": ["search_meetings", "get_meeting_transcript", "get_meetings"]},
+   {"server": "HubSpot", "tools": ["search_crm_objects", "manage_crm_objects"]},
+   {"server": "Gmail", "tools": ["create_draft"]},
+   {"server": "Slack", "tools": ["slack_search_channels", "slack_send_message"]}]}}

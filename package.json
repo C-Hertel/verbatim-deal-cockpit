@@ -1,0 +1,19 @@
+{
+  "name": "verbatim-deal-cockpit",
+  "description": "Deal qualification from what the buyer said. MEDDPICC from call transcripts, every score tied to a checked quote. Runs inside Claude.",
+  "license": "MIT",
+  "author": "Christian Hertel",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "check": "tsc --noEmit",
+    "build": "node build.mjs",
+    "test": "node build.mjs --test && node --test test/out/core.test.js",
+    "build:demo": "node build.mjs --demo",
+    "build:share": "node build.mjs --share"
+  },
+  "devDependencies": {
+    "esbuild": "^0.24.0",
+    "typescript": "^5.6.0"
+  }
+}
